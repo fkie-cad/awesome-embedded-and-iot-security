@@ -86,6 +86,7 @@ Software tools for analyzing embedded/IoT devices and firmware.
 - [dumpflash](https://github.com/ohjeongwook/dumpflash) - Low-level NAND Flash dump and parsing utility.
 - [flashrom](https://github.com/flashrom/flashrom) - Tool for detecting, reading, writing, verifying and erasing flash chips.
 - [Samsung Firmware Magic](https://github.com/chrivers/samsung-firmware-magic) - Decrypt Samsung SSD firmware updates.
+- [Destiny Verification Suite](https://github.com/karany97/destiny) - Zero-dependency CLI and pre-commit hooks for EU CRA CycloneDX 1.6 SBOMs, OASIS CSAF 2.0 metadata, and Trojan Source checks.
 
 ## Hardware Tools
 
