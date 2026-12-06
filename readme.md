@@ -86,6 +86,7 @@ Software tools for analyzing embedded/IoT devices and firmware.
 - [dumpflash](https://github.com/ohjeongwook/dumpflash) - Low-level NAND Flash dump and parsing utility.
 - [flashrom](https://github.com/flashrom/flashrom) - Tool for detecting, reading, writing, verifying and erasing flash chips.
 - [Samsung Firmware Magic](https://github.com/chrivers/samsung-firmware-magic) - Decrypt Samsung SSD firmware updates.
+- [CISA KEV and NVD CVE MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Open-source zero-key MCP server for live CISA Known Exploited Vulnerabilities and NIST NVD CVE triage ([hosted docs](https://mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/)).
 
 ## Hardware Tools
 
