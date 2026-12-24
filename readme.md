@@ -198,6 +198,8 @@ Software tools for analyzing embedded/IoT devices and firmware.
 
 ## Websites
 
+- [CamFirmware](https://camfirmware.com) - Free index of camera firmware, hacks and custom firmware for 443 models across 16 brands, listing official and community versions per model.
+
 - [Hacking Printers Wiki](http://hacking-printers.net/wiki/index.php/Main_Page) - All things printer.
 - [OWASP Embedded Application Security Project](https://owasp.org/www-project-embedded-application-security/) - Development best practices and list of hardware and software tools.
 - [OWASP Internet of Things Project](https://owasp.org/www-project-internet-of-things/) - IoT common vulnerabilities and attack surfaces.
